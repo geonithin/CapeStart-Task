@@ -1,4 +1,8 @@
-import os,cv2,pickle,shutil,sys
+import os
+import cv2
+import pickle
+import shutil
+import sys
 s=64
 with open('model.pkl','rb') as f:m=pickle.load(f)
 def c(p):
